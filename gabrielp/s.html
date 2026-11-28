@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arquivos S.H.I.E.L.D. | Portal dos Vingadores</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Barra de Acessibilidade Interativa -->
+    <nav class="menu-acessibilidade">
+        <span class="icone-reator" title="Reator Arc Ativo">🔵</span>
+        <button id="btnModoEscuro" aria-label="Alternar entre modo padrão e modo furtivo">Modo Furtivo S.H.I.E.L.D. 🕶️</button>
+        <button id="btnAumentarFonte" aria-label="Aumentar tamanho do texto">Aumentar Fonte +</button>
+        <button id="btnDiminuirFonte" aria-label="Diminuir tamanho do texto">Diminuir Fonte -</button>
+        <button id="btnLeituraVoz" aria-label="Ouvir o relatório da missão">Ouvir Relatório 🔊</button>
+    </nav>
+
+    <!-- Elemento Decorativo Flutuante (Escudo/Radar) -->
+    <div class="radar-topo-esquerda"></div>
+    <div class="escudo-flutuante" title="Protocolo Vingadores">🛡️</div>
+
+    <div class="container-principal">
+
+        <!-- Cabeçalho Principal -->
+        <header class="cabecalho-portal">
+            <div class="topo-layout">
+                <div class="espaco-logo">
+                    <span class="logo-texto">🅰️ AVENGERS</span>
+                </div>
+                <div class="meta-portal">Nível de Segurança 10 | Banco de Dados Oficial</div>
+            </div>
+
+            <h1 class="titulo-portal">
+                <span class="parte-um">Iniciativa Vingadores</span>
+                <span class="parte-dois">Os Heróis Mais Poderosos da Terra</span>
+            </h1>
+           
+            <p class="subtitulo">“Houve uma ideia... reunir um grupo de pessoas extraordinárias para lutar as batalhas que nunca conseguiríamos vencer sozinhos.”</p>
+
+            <!-- Menu de Navegação Interativo -->
+            <nav class="menu-navegacao" aria-label="Navegação Principal">
+                <button class="btn-nav ativo" data-secao="missao">📄 Relatório de Missão</button>
+                <button class="btn-nav" data-secao="herois">🦸‍♂️ Dossiê dos Heróis</button>
+                <button class="btn-nav" data-secao="galeria">📸 Arquivos Visuais</button>
+                <button id="btnAlerta" class="btn-nav btn-alerta">🚨 Ativar Protocolo</button>
+            </nav>
+        </header>
+
+        <!-- Banner de Alerta Interativo (Oculto por padrão) -->
+        <div id="bannerAlerta" class="banner-alerta oculto">
+            <strong>⚠️ ALERTA NÍVEL ÔMEGA:</strong> Todos os Vingadores devem se apresentar imediatamente na Torre Stark!
+            <button id="btnFecharAlerta" aria-label="Fechar alerta">✖</button>
+        </div>
+
+        <div class="layout-portal">
+           
+            <!-- Conteúdo Principal -->
+            <main class="conteudo-principal">
+                <article id="textoConteudo" class="post-portal">
+                    
+                    <!-- Seção 1: Relatório de Missão -->
+                    <div id="secao-missao" class="secao-conteudo">
+                        <header class="header-post">
+                            <h2>A Batalha de Nova York e o Legado da Equipe</h2>
+                            <p class="autor"><strong>Por:</strong> Diretor Nick Fury | 📅 Arquivo Confidencial</p>
+                        </header>
+
+                        <div class="container-imagem-post">
+                            <img src="https://images.unsplash.com/photo-1635863138275-d9b33299680b?auto=format&fit=crop&w=900&q=80" alt="Armadura tecnológica inspirada no Homem de Ferro" class="imagem-post">
+                            <span class="legenda-imagem">Tecnologia das Indústrias Stark em operação tática</span>
+                        </div>
+
+                        <p>Quando ameaças globais ultrapassam a capacidade de defesa das forças convencionais, a Iniciativa Vingadores entra em ação. Formada inicialmente por gênios bilionários, supersoldados, deuses nórdicos e agentes de elite, a equipe tornou-se a última linha de defesa da humanidade.</p>
+     
+                        <div class="container-imagem-post imagem-lateral">
+                            <img src="https://images.unsplash.com/photo-1612036782180-6f0b6cd846fe?auto=format&fit=crop&w=500&q=80" alt="Quadrinhos clássicos dos super-heróis" class="imagem-post">
+                            <span class="legenda-imagem">Registros históricos da equipe</span>
+                        </div>
+
+                        <p>Cada integrante traz habilidades únicas para o campo de batalha. Enquanto Tony Stark fornece suporte aéreo e inteligência artificial através do sistema J.A.R.V.I.S., Steve Rogers lidera as estratégias em solo com disciplina impecável e seu escudo de Vibranium.</p>
+         
+                        <p>Mesmo diante de inimigos cósmicos como Loki, Ultron e Thanos, a força dos Vingadores nunca esteve apenas em seus poderes individuais, mas na capacidade de permanecerem unidos quando tudo parece perdido.</p>
+                    </div>
+
+                    <!-- Seção 2: Dossiê Interativo dos Heróis -->
+                    <section id="secao-herois" class="secao-herois">
+                        <h3>Selecione um Vingador para Inspecionar o Dossiê</h3>
+                        <div class="botoes-herois">
+                            <button class="btn-heroi ativo" data-heroi="ironman">Homem de Ferro</button>
+                            <button class="btn-heroi" data-heroi="capitao">Capitão América</button>
+                            <button class="btn-heroi" data-heroi="thor">Thor</button>
+                            <button class="btn-heroi" data-heroi="hulk">Hulk</button>
+                            <button class="btn-heroi" data-heroi="viuva">Viúva Negra</button>
+                        </div>
+
+                        <div id="cardHeroi" class="card-heroi">
+                            <h4 id="heroiNome">Tony Stark — Homem de Ferro</h4>
+                            <p id="heroiClasse" class="tag-classe">Classe: Gênio / Armadura Motorizada</p>
+                            <p id="heroiDescricao">Filantropo, engenheiro brilhante e criador da armadura Mark. Utiliza um Reator Arc miniaturizado no peito para alimentar sistemas de voo, repulsores de energia e inteligência tática avançada.</p>
+                            <div class="barra-poder">
+                                <span>Nível de Ameaça / Poder:</span>
+                                <div class="progresso-fundo">
+                                    <div id="heroiPoder" class="progresso-fill" style="width: 90%;">90%</div>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- Seção 3: Galeria Visual -->
+                    <section id="secao-galeria" class="galeria-post">
+                        <h3>Arquivos Visuais da S.H.I.E.L.D.</h3>
+                        <div class="grid-galeria">
+                            <div class="item-galeria">
+                                <img src="https://images.unsplash.com/photo-1569003339405-ea396a5a8a90?auto=format&fit=crop&w=400&q=80" alt="Escudo inspirado no Capitão América" class="imagem-galeria">
+                                <span class="legenda-imagem">Liga de Vibranium</span>
+                            </div>
+                            <div class="item-galeria">
+                                <img src="https://images.unsplash.com/photo-1624213111452-35e8d3d5cc18?auto=format&fit=crop&w=400&q=80" alt="Arte temática de super-heróis" class="imagem-galeria">
+                                <span class="legenda-imagem">Operação Nova York</span>
+                            </div>
+                            <div class="item-galeria">
+                                <img src="https://images.unsplash.com/photo-1608889175123-8ee362201f81?auto=format&fit=crop&w=400&q=80" alt="Action figure de herói" class="imagem-galeria">
+                                <span class="legenda-imagem">Tecnologia Stark</span>
+                            </div>
+                        </div>
+                    </section>
+                </article>
+            </main>
+
+            <!-- Barra Lateral -->
+            <aside class="barra-lateral">
+                <div class="widget-portal">
+                    <h3>Status da Torre</h3>
+                    <p><strong>Localização:</strong> Manhattan, NY</p>
+                    <p><strong>Sistema IA:</strong> F.R.I.D.A.Y. Online</p>
+                    <p><strong>Defesas:</strong> 100% Operacionais</p>
+                </div>
+                <div class="widget-portal">
+                    <h3>Acesso Rápido</h3>
+                    <ul>
+                        <li><a href="#secao-missao">Relatório de Missão</a></li>
+                        <li><a href="#secao-herois">Banco de Heróis</a></li>
+                        <li><a href="#secao-galeria">Galeria S.H.I.E.L.D. 🛡️</a></li>
+                    </ul>
+                </div>
+            </aside>
+
+        </div>
+
+        <footer class="rodape">
+            <p>&copy; 2026 - Iniciativa Vingadores & S.H.I.E.L.D. | Desenvolvido com foco em acessibilidade e interatividade.</p>
+        </footer>
+
+    </div>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
